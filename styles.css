@@ -491,7 +491,7 @@ header nav ul li:hover::after{
     }
 
     .product-name {
-        font-size: 1.5rem;
+        font-size: 0.5rem;
     }
 
     .description {
@@ -513,8 +513,18 @@ header nav ul li:hover::after{
         margin-bottom: 20px;
     }
 
-    .indicators, .numbers { 
-        margin-top: 12px;
+    .indicators {
+        position: absolute;
+        bottom: 50px;
+        z-index: 25px;
+    }
+
+    .indicators .numbers,
+    .indicators .dots {
+        margin-top: 0;
+    }
+
+    .indicators, .numbers{ 
         opacity: 1;
         z-index: 30;
     }
@@ -522,4 +532,6 @@ header nav ul li:hover::after{
     .numbers {
         font-size: 1.5rem;
     }
+
+    
 }
