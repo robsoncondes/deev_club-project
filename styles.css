@@ -433,8 +433,9 @@ header nav ul li:hover::after{
     }
 
     main.container, .list {
-        margin-top: 0;
-        padding-top: 8px;
+
+        overflow: visible;
+        min-height: auto;
     }
 
     .logo {
@@ -512,8 +513,10 @@ header nav ul li:hover::after{
         margin-bottom: 20px;
     }
 
-    .indicators {
-        margin-bottom: 15px;
+    .indicators, .numbers { 
+        margin-top: 12px;
+        opacity: 1;
+        z-index: 30;
     }
 
     .numbers {
