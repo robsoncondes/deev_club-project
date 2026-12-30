@@ -462,6 +462,21 @@ header nav ul li:hover::after{
         margin-bottom: 4px;
     }
 
+    .mobile-menu {
+    display: none;
+    position: absolute;
+    top: 64px;
+    right: 16px;
+    background: #0d2342;
+    padding: 12px 20px;
+    border-radius: 10px;
+    z-index: 50;
+    }
+
+    .mobile-menu.open {
+        display: block;
+    }
+
     .mobile-menu-icon {
         display:block;
         position: absolute;
@@ -470,38 +485,41 @@ header nav ul li:hover::after{
         z-index: 20;
     }
 
-    .mobile-menu-icon span {
+    .mobile-menu-icon button {
         background-color: transparent;
         border: none;
         cursor: pointer;
-        font-size: 2rem;
-        line-height: 1;
     }
-
+    
     .mobile-menu ul {
         display: flex;
         flex-direction: column;
         text-align: center;
-        padding-bottom: 1rem;
+        margin-top: -8px;
+        
     }
 
     .mobile-menu ul li {
         display: block;
-        padding-top: 1.2rem;
+        margin-top: 5px;
+        gap: 2px;
     }
 
     .product-tag {
-        font-size: 0.7rem;
+        font-size: 1.5rem;
         margin-top: 25px;
     }
 
     .product-name {
-        font-size: 0.5rem;
+        font-size: 1.2rem;
+        margin-top: 15px;
     }
 
     .description {
-        font-size: 0.7rem;
-        max-width: 300px;
+        font-size: 0.88rem;
+        line-height: 1.5;
+        max-width: 320px;
+        margin: 0 auto 12px;
     }
 
     .arrows #prev {
@@ -515,6 +533,7 @@ header nav ul li:hover::after{
     }
 
     .btn {
+        font-size: 1rem;
         margin-bottom: 20px;
     }
 
